@@ -4,7 +4,14 @@
 
 Dashboard UI for running a workshop end to end: job orders, inventory, sales and invoicing, accounting, employees and attendance — in one Arabic-friendly admin interface.
 
-This repository is the **frontend**. The API lives in the companion [iwms-backend](https://github.com/Mostafa1Elgamal/iwms-backend) repository (Node.js/Express + MongoDB). The UI started from a Figma design bundle ([Workshop Manager Dashboard UI](https://www.figma.com/design/UvvSweUnAvZGaqCeIW3EuN/Workshop-Manager-Dashboard-UI)) and was then wired to the real backend: JWT login, protected routes, and live API data.
+## Live demo
+
+- **Live app:** https://iwms-wheat.vercel.app
+- **API:** https://iwms-api.vercel.app
+
+The live app opens on a sign-in screen; the API root returns a status response confirming it is running.
+
+This repository is the **frontend**. The API lives in the companion [iwms-backend](https://github.com/Mostafa1Elgamal/iwms-backend) repository (Node.js/Express + MongoDB). The UI started from a Figma design bundle ([Workshop Manager Dashboard UI](https://www.figma.com/design/UvvSweUnAvZGagCeIW3EuN/Workshop-Manager-Dashboard-UI)) and was then wired to the real backend: JWT login, protected routes, and live API data.
 
 ## Modules
 
@@ -48,10 +55,11 @@ npm run build
 
 ## CI
 
-GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) installs dependencies and runs the production build on every push to `main` and on pull requests.
+GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) installs dependencies and runs the production build on pushes and pull requests to `main`.
 
 ## Roadmap
 
-- [ ] Screenshots/GIFs of the main modules and a deployed demo
+- [x] Deployed demo (frontend + API), linked above
+- [ ] Screenshots/GIFs of the main modules
 - [ ] Component tests for the auth and jobs flows
 - [ ] Normalize module folder naming (`INVENTORYY/`, `JOBS/`)
